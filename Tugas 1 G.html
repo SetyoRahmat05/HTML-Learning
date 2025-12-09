@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Contoh</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER */
+        .header {
+            background-color: #fde4c9;
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #e0a96d;
+        }
+
+        /* NAVIGASI */
+        .nav {
+            background-color: #d8e7fb;
+            text-align: center;
+            padding: 15px;
+            border: 1px solid #b3c7e6;
+        }
+
+        /* KONTEN + MENU WRAPPER */
+        .container {
+            display: flex;
+            border-left: 1px solid #e6b38a;
+            border-right: 1px solid #e6b38a;
+        }
+
+        /* KONTEN */
+        .content {
+            flex: 3;
+            padding: 30px;
+            background-color: #f7d3d1;
+            min-height: 250px;
+        }
+
+        /* MENU SAMPING */
+        .sidebar {
+            flex: 1;
+            background-color: #d9e9d5;
+            padding: 20px;
+            border-left: 1px solid #b4c7ab;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #fde4c9;
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #e0a96d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">HEADER</div>
+
+    <div class="nav">NAVIGASI</div>
+
+    <div class="container">
+        <div class="content">
+            <h1>Heading 1</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
+            incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+
+        <div class="sidebar">
+            <strong>Menu:</strong>
+            <ul>
+                <li>Home</li>
+                <li>Berita</li>
+                <li>Layanan</li>
+                <li>Kontak</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">FOOTER</div>
+
+</body>
+</html>
