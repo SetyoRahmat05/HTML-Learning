@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+</head>
+
+<body>
+    <h2>To-Do List</h2>
+
+    <input type="text" id="inputTugas" placeholder="Tulis tugas...">
+    <button onclick="tambahTugas()">Tambah</button>
+
+    <ul id="daftarTugas">
+
+    </ul>
+
+    <script>
+        function tambahTugas() {
+            let input = document.getElementById("inputTugas");
+            let tugas = input.value.trim();
+
+            if (tugas === "") {
+                alert("Tugas tidak boleh kosong!");
+                return;
+            }
+
+            let li = document.createElement("li");
+            li.textContent = tugas;
+
+            document.getElementById("daftarTugas").appendChild(li);
+
+            input.value = "";
+        }
+    </script>
+</body>
+</html>

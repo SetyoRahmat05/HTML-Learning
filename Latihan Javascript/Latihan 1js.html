@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kalkulator Alert</title>
+</head>
+<body>
+
+<script>
+
+var a = parseFloat(prompt("Masukkan angka 1:"));
+
+
+var b = parseFloat(prompt("Masukkan angka 2:"));
+
+
+var op = prompt(
+    "Pilih operasi (+, -, *, /):\n" 
+
+);
+
+var hasil;
+
+
+if (op === "+") hasil = a + b;
+else if (op === "-") hasil = a - b;
+else if (op === "*") hasil = a * b;
+else if (op === "/") hasil = a / b;
+else hasil = "Gk Ada Cuy";
+
+
+alert("Hasil:\n" + a + " " + op + " " + b + " = " + hasil);
+</script>
+
+</body>
+</html>
