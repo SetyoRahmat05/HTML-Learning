@@ -156,3 +156,27 @@ navmid {
     .footer h5 {
     margin-bottom: 20px;
 }
+
+/* Default (Desktop) */
+.custom-caption {
+  bottom: 30%;
+}
+
+.JudulCarou {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .custom-caption {
+    bottom: 10%;
+  }
+
+  .JudulCarou {
+    font-size: 45px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    display: inline-block;
+  }
+}
